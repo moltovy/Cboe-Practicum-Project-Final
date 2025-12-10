@@ -1,0 +1,9 @@
+BSM Validation (Corridor 21-45 DTE, -15% to +15% mny)
+- ATM30: MAE=0.1256, MAPE=6.5198%
+- DVOL: MAE=0.1593, MAPE=7.9844%
+- IV: MAE=0.0326, MAPE=1.5786%
+- RV30: MAE=0.3506, MAPE=17.2078%
+- VIX: MAE=0.5752, MAPE=24.8004%
+
+Best model count by bucket:
+- IV: 18
